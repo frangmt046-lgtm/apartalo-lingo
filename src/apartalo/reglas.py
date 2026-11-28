@@ -28,3 +28,7 @@ def total_compra(sueltas, grupales, personas, paquetes, paquetes5=0):
         if personas < 2 or personas > 6:
             raise ValueError("Una sesión grupal debe tener de 2 a 6 personas")
     return 320 * sueltas + 190 * grupales * personas + 2700 * paquetes + 1450 * paquetes5
+
+
+def puede_reprogramar_paquete(reprogramaciones_hechas):
+    return True
