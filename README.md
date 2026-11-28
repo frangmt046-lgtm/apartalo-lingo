@@ -18,7 +18,7 @@ La app es una plataforma para comprar y agendar sesiones, esta esta enfocada par
 |---|---|
 | 🎩 PO | se desarrollo y priorizo el backlog del proyecto |
 | 🎩 SM | se configuro el tablero en github y los límites WIP |
-| 🎩 Desarrollador | se desarrollaron R1 y R2 con sus pruebas  |
+| 🎩 Desarrollador | se desarrollaron R1 y R2 con sus pruebas; en el Sprint 2, el cambio del cliente y R3 |
 
 ## Cómo está organizado este repositorio
 
@@ -33,6 +33,18 @@ La app es una plataforma para comprar y agendar sesiones, esta esta enfocada par
 | Issues `rnf` + `docs/07_rnf.md` | Requisitos no funcionales | 7 |
 | `metricas/` + `docs/08_metricas.md` | Fotografía del tablero y consultas SQL | 8 |
 | `ENTREGA.md` | Enlaces a cada evidencia | Entrega |
+
+### Evidencia 2 (Sprint 2 y versión 1.0)
+
+| Carpeta o archivo | Qué contiene | Ejercicio |
+|---|---|---|
+| Issue #24 + `docs/09_cambio_del_cliente.md` + `features/total_compra.feature` | El cambio del cliente, impacto, refinamiento y tabla FIT | 1 |
+| `docs/10_sprint2_planeacion.md` | Cierre del Sprint 1, carga máxima, compromiso, capacidad y pronóstico | 2 |
+| `src/apartalo/` + `tests/` + `docs/11_tdd_sprint2.md` | Regresión del cambio, R3 con TDD y un RNF más | 3 |
+| `burndown_sprint2.xlsx` + `docs/12_burndown_y_herramientas.md` | Burndown, equivalencias entre herramientas y matriz de decisión | 4 |
+| `docs/13_apartalo_crece.md` | Estructura de equipos de Apártalo | 5 |
+| `metricas/tablero_s2.tsv` + `metricas/consultas_s2.sql` + `docs/14_cierre_v1.md` + `CHANGELOG.md` | Métricas, revisión, retrospectiva y versión 1.0 | 6 |
+| `ENTREGA2.md` | Enlaces a cada evidencia de la Evidencia 2 | Entrega |
 
 ## Cómo correr las pruebas
 
