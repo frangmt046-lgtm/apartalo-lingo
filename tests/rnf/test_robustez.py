@@ -13,7 +13,7 @@ def test_horas_invalidas_se_rechazan(horas):
 @pytest.mark.parametrize("sueltas, grupales, personas, paquetes", [
     (-1, 0, 0, 0),
     (0, 1, 1, 0),
-    (0, 1, 5, 0),
+    (0, 1, 7, 0),  # Sprint 2: 5 personas ya es válido, el primer inválido es 7
     (0, 0, 0, -2)
 ])
 def test_compras_invalidas_se_rechazan(sueltas, grupales, personas, paquetes):
