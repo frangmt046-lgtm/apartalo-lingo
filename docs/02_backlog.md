@@ -27,10 +27,10 @@
 | Término | Qué significa para mi cliente |
 |---|---|
 | Sesión | Una clase de 50 minutos con un tutor, que puede ser individual o grupal |
-| Paquete | 10 sesiones individuales con un precio menor |
+| Paquete | 10 sesiones individuales por $2 700, o (desde el Sprint 2, #24) 5 sesiones por $1 450; se reprograma máximo 3 veces (R3) |
 | Hora pico | Horario mas solicitado de la semana |
 | Reprogramación | Cambio de una sesion un máximo de 3 veces con penalización aplicable|
-| Sesión grupal | Una clase de 50 min con un tutor y entre 2 a 4 alumnos |
+| Sesión grupal | Una clase de 50 min con un tutor y entre 2 y 6 alumnos (antes 2 a 4; cambió en el Sprint 2, #24) |
 
 ## 2.6 El iceberg
 
