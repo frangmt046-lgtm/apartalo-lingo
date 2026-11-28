@@ -15,16 +15,16 @@ def cambio_de_sesion(horas_anticipacion):
         return ("pierde", 0)
     return ("reprograma", 80)
 
-def total_compra(sueltas, grupales, personas, paquetes):
-    """R1: total de una compra en Lingo.
+def total_compra(sueltas, grupales, personas, paquetes, paquetes5=0):
+    """R1: total de una compra en Lingo (cambio del Sprint 2, historia #24).
 
-    total = sueltas × 320 + grupales × 190 × personas + paquetes × 2700
+    total = sueltas × 320 + grupales × 190 × personas + paquetes × 2700 + paquetes5 × 1450
     Lanza ValueError si hay cantidades negativas o si una sesión
-    grupal no tiene de 2 a 4 personas.
+    grupal no tiene de 2 a 6 personas.
     """
-    if sueltas < 0 or grupales < 0 or paquetes < 0:
+    if sueltas < 0 or grupales < 0 or paquetes < 0 or paquetes5 < 0:
         raise ValueError("Las cantidades no pueden ser negativas")
     if grupales > 0:
-        if personas < 2 or personas > 4:
-            raise ValueError("Una sesión grupal debe tener de 2 a 4 personas")
-    return 320 * sueltas + 190 * grupales * personas + 2700 * paquetes
+        if personas < 2 or personas > 6:
+            raise ValueError("Una sesión grupal debe tener de 2 a 6 personas")
+    return 320 * sueltas + 190 * grupales * personas + 2700 * paquetes + 1450 * paquetes5
