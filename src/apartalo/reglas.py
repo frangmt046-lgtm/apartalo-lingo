@@ -30,11 +30,19 @@ def total_compra(sueltas, grupales, personas, paquetes, paquetes5=0):
     return 320 * sueltas + 190 * grupales * personas + 2700 * paquetes + 1450 * paquetes5
 
 
+MAX_REPROGRAMACIONES_PAQUETE = 3
+
+
 def puede_reprogramar_paquete(reprogramaciones_hechas):
-    if not isinstance(reprogramaciones_hechas, int):
-        raise ValueError("Las reprogramaciones deben ser un número entero")
-    if reprogramaciones_hechas < 0:
-        raise ValueError("Las reprogramaciones no pueden ser negativas")
-    if reprogramaciones_hechas >= 3:
-        return False
-    return True
+    """R3: dice si un paquete (de 10 o de 5 sesiones) se puede reprogramar otra vez.
+
+    Un paquete se puede reprogramar como máximo 3 veces (historia #6):
+    - 0, 1 o 2 reprogramaciones hechas: True (se permite la siguiente)
+    - 3 o más reprogramaciones hechas: False
+    El cargo de cada reprogramación lo sigue decidiendo R2 (cambio_de_sesion).
+    Lanza ValueError si el número no es un entero o es negativo.
+    """
+    es_entero = isinstance(reprogramaciones_hechas, int) and not isinstance(reprogramaciones_hechas, bool)
+    if not es_entero or reprogramaciones_hechas < 0:
+        raise ValueError("Las reprogramaciones deben ser un entero de 0 o más")
+    return reprogramaciones_hechas < MAX_REPROGRAMACIONES_PAQUETE
