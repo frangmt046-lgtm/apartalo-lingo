@@ -31,3 +31,22 @@ def test_compra_combinada_suma_todo():
 def test_cantidades_negativas_dan_error():
     with pytest.raises(ValueError):
         total_compra(sueltas=-1, grupales=0, personas=0, paquetes=0)
+
+# Sprint 2 (#24): paquete de 5 sesiones y grupales de 2 a 6 personas
+@pytest.mark.unitaria
+def test_un_paquete_de_5_cuesta_1450():
+    assert total_compra(sueltas=0, grupales=0, personas=0, paquetes=0, paquetes5=1) == 1450
+
+@pytest.mark.unitaria
+def test_un_grupal_con_6_personas_cuesta_1140():
+    assert total_compra(sueltas=0, grupales=1, personas=6, paquetes=0) == 1140
+
+@pytest.mark.unitaria
+def test_un_grupal_con_7_personas_da_error():
+    with pytest.raises(ValueError):
+        total_compra(sueltas=0, grupales=1, personas=7, paquetes=0)
+
+@pytest.mark.unitaria
+def test_paquetes_de_5_negativos_dan_error():
+    with pytest.raises(ValueError):
+        total_compra(sueltas=0, grupales=0, personas=0, paquetes=0, paquetes5=-1)
