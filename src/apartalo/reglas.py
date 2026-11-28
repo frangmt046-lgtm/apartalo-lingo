@@ -31,6 +31,8 @@ def total_compra(sueltas, grupales, personas, paquetes, paquetes5=0):
 
 
 def puede_reprogramar_paquete(reprogramaciones_hechas):
+    if not isinstance(reprogramaciones_hechas, int):
+        raise ValueError("Las reprogramaciones deben ser un número entero")
     if reprogramaciones_hechas < 0:
         raise ValueError("Las reprogramaciones no pueden ser negativas")
     if reprogramaciones_hechas >= 3:
