@@ -62,16 +62,16 @@ Cada escenario tiene una sola transición (Dado → Cuando → Entonces).
 
 ## 9.5 Tabla FIT: antes y después
 
-> Escrita **antes de tocar el código**. La columna "Resultado real" se llenó en el Ejercicio 3 (ver `11_tdd_sprint2.md`).
+> La predicción se escribió **antes de tocar el código** (commit [906b163](https://github.com/frangmt046-lgtm/apartalo-lingo/commit/906b163)). La columna "Resultado real" se llenó en el Ejercicio 3 con la salida del commit ROJO [3773704](https://github.com/frangmt046-lgtm/apartalo-lingo/commit/3773704) (ver `11_tdd_sprint2.md`).
 
 | sueltas, grupales, personas, paquetes 10 | paquetes 5 | Esperado antes del aviso | Esperado ahora | ¿Mi código actual pasaría? (predicción) | Resultado real |
 |---|---|---|---|---|---|
-| 0, 1, 4, 0 | 0 | $760 | $760 | ✅ | (se llena en el Ej. 3) |
-| 0, 1, 5, 0 | 0 | error (más de 4) | $950 | ❌ | (se llena en el Ej. 3) |
-| 0, 1, 6, 0 | 0 | error (más de 4) | $1 140 | ❌ | (se llena en el Ej. 3) |
-| 0, 1, 7, 0 | 0 | error | error | ✅ | (se llena en el Ej. 3) |
-| 0, 0, 0, 0 | 1 | no existía | $1 450 | ❌ | (se llena en el Ej. 3) |
-| 1, 1, 2, 1 | 1 | no existía | $4 850 | ❌ | (se llena en el Ej. 3) |
+| 0, 1, 4, 0 | 0 | $760 | $760 | ✅ | ❌ falló: `TypeError` — la prueba ahora manda 5 argumentos y la función solo aceptaba 4 (no lo predije) |
+| 0, 1, 5, 0 | 0 | error (más de 4) | $950 | ❌ | ❌ falló: `ValueError` en lugar de 950 |
+| 0, 1, 6, 0 | 0 | error (más de 4) | $1 140 | ❌ | ❌ falló: `ValueError` en lugar de 1140 |
+| 0, 1, 7, 0 | 0 | error | error | ✅ | ✅ pasó (lanza `ValueError`, prueba aparte con 4 argumentos) |
+| 0, 0, 0, 0 | 1 | no existía | $1 450 | ❌ | ❌ falló: `TypeError` (no existe el parámetro) |
+| 1, 1, 2, 1 | 1 | no existía | $4 850 | ❌ | ❌ falló: `TypeError` |
 
 ## 9.6 Reflexión: ¿por qué en cascada sería caro?
 

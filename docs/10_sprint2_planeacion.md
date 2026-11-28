@@ -75,7 +75,7 @@ Si quedó algo en rojo, qué negocié como PO: nada quedó en rojo. Documentaci�
 | Acción de la retrospectiva del Sprint 1 | Qué hice en este sprint | Dónde se ve (enlace) |
 |---|---|---|
 | 1. Trabajar 4 horas diarias | La planeé (3 h/día en la capacidad), pero **no la cumplí**: el trabajo se concentró al final del sprint. Se ve en la línea plana del burndown. | [burndown](12_burndown_y_herramientas.md) · [`burndown_sprint2.xlsx`](../burndown_sprint2.xlsx) |
-| 2. Aumentar la cantidad de pruebas pytest | Pasé de 27 a 54 pruebas: nuevas unitarias y de aceptación del cambio, R3 completa con TDD y nuevas pruebas `rnf`. | [tests/](../tests) · [11_tdd_sprint2.md](11_tdd_sprint2.md) |
+| 2. Aumentar la cantidad de pruebas pytest | Pasé de 27 a 55 pruebas: nuevas unitarias y de aceptación del cambio, R3 completa con TDD y nuevas pruebas `rnf`. | [tests/](../tests) · [11_tdd_sprint2.md](11_tdd_sprint2.md) |
 
 ## 10.6 Pronóstico (Figura 7 del Tema 14)
 
