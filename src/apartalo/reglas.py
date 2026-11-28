@@ -31,6 +31,8 @@ def total_compra(sueltas, grupales, personas, paquetes, paquetes5=0):
 
 
 def puede_reprogramar_paquete(reprogramaciones_hechas):
+    if reprogramaciones_hechas < 0:
+        raise ValueError("Las reprogramaciones no pueden ser negativas")
     if reprogramaciones_hechas >= 3:
         return False
     return True
