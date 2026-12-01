@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de este proyecto, por versión. La versión más reciente va arriba.
 
-## [v1.0] — Sprint 2 (11 – 23 nov 2026)
+## [v1.0] — Sprint 2 (11 – 23 nov 2026; trabajo hecho el 28 nov)
 
 ### Agregado
 - **R3 — Límite de reprogramaciones de un paquete** ([#6](https://github.com/frangmt046-lgtm/apartalo-lingo/issues/6)): `reglas.puede_reprogramar_paquete()` permite reprogramar un paquete (de 10 o de 5) como máximo 3 veces; lanza `ValueError` con números negativos o que no son enteros. Escenarios en `features/reprogramacion_paquete.feature` y pruebas de aceptación.

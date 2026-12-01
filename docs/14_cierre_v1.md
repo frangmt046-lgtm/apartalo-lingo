@@ -3,7 +3,7 @@
 
 ## Parte A — Métricas: Sprint 1 contra Sprint 2
 
-Fecha de la segunda fotografía (`metricas/tablero_s2.tsv`): 23 nov 2026 (cierre del Sprint 2). La primera fotografía, [`metricas/tablero.tsv`](../metricas/tablero.tsv), se queda intacta.
+Fecha de la segunda fotografía (`metricas/tablero_s2.tsv`): 30 nov 2026. Inicio y Terminado de las historias del Sprint 2 tienen la fecha real en que se hizo el trabajo (28 nov), no la fecha de cierre del sprint. La primera fotografía, [`metricas/tablero.tsv`](../metricas/tablero.tsv), se queda intacta.
 
 Comando:
 
@@ -53,6 +53,18 @@ puntos_que_quedan | velocidad_s2 | sprints_exactos | sprints_que_faltan
 ```
 
 **Interpretación:**
+**Velocidad por sprint:**
+
+![Velocidad por sprint](img/velocidad_por_sprint.png)
+
+**El product backlog antes y después del Sprint 2:**
+
+| | Antes del Sprint 2 | Después del Sprint 2 |
+|---|---|---|
+| Historias liberadas | #1, #3 (8 puntos) | #1, #3, #24, #6, #22 (15 puntos) |
+| Historias nuevas | — | #24 (cambio del cliente, entró y salió en el sprint), #25 (para el Sprint 3) |
+| Puntos sin liberar (sin la épica Won't) | 123 (incluye #6; #22 todavía no tenía puntos) | 124 (incluye la nueva #25) |
+
 - **¿Mejoré del Sprint 1 al Sprint 2?** En cumplimiento me mantuve (1.0 en los dos), pero en puntos entregué uno menos (8 → 7) porque la carga máxima bajó y me comprometí con menos. Sí mejoré en calidad: pasé de 27 a 55 pruebas y la regresión del cambio la atrapó la suite antes de tocar el código. El tiempo de ciclo de 0 días **no es una mejora real**: las tres historias empezaron y terminaron el último día, que es lo mismo que muestra el burndown plano. Lo sano sería un ciclo corto pero repartido en el sprint.
 - **¿El pronóstico del Ejercicio 2 se parece al de la consulta e)? ¿Por qué?** Sí: en el Ejercicio 2 pronostiqué unos **18 sprints** contando las Could, y la consulta da **18**. Llegan por caminos distintos: el del Ejercicio 2 usa 8 puntos por sprint pero desperdicia capacidad en cada corte (sprints de 4 o 5 puntos cuando la siguiente historia no cabe); la consulta usa 7 puntos y divide todo de corrido, sin cortes, y además ya cuenta la historia nueva del Sprint 3 (#25, 3 puntos). Los dos son optimistas en algo: las historias de 13 y 21 puntos todavía hay que dividirlas, y al dividirlas casi siempre crecen.
 
@@ -75,13 +87,13 @@ Salida final: `pytest` → **55 passed**.
 ## Parte C — Retrospectiva del Sprint 2 · 🎩 SM
 
 - **¿Funcionaron las acciones del Sprint 1?**
-  1. *Trabajar 4 horas diarias* — **no funcionó**. Ni siquiera las 3 h diarias que planeé: el burndown quedó plano 8 días y todo se hizo al final. La acción era demasiado grande para mi horario de trabajo.
+  1. *Trabajar 4 horas diarias* — **no funcionó**, y no era realista: trabajo de lunes a viernes y solo puedo hacer tareas en fin de semana. El burndown quedó plano 8 días y todo se hizo en un solo fin de semana, después de la fecha de cierre.
   2. *Aumentar la cantidad de pruebas pytest* — **sí funcionó**: de 27 a 55 pruebas, y gracias a ellas el cambio del cliente se hizo sin romper R1 ni R2.
 - **¿Qué salió bien?** El TDD: el ROJO del cambio mostró exactamente qué se rompía (incluso un caso que no predije en la tabla FIT), R3 salió con 4 ciclos ROJO → VERDE y un refactor, y se cumplió el 100 % de lo comprometido.
-- **¿Qué hay que mejorar?** El ritmo: trabajar todo el último día es riesgoso (sin margen para negociar alcance) y el cliente no ve avance. También avisar al PO cuando el impedimento del horario aparece, no al final.
+- **¿Qué hay que mejorar?** El ritmo y la fecha: hacer todo en una sola jornada es riesgoso (sin margen para negociar alcance), el cliente no ve avance y terminé después del cierre del sprint. También avisar al PO (y al profesor) cuando el impedimento del horario aparece, no al final.
 - **Acciones para un Sprint 3:**
-  1. **Bloques fijos de 1 h en el calendario**, 5 días por semana, y actualizar el burndown al final de cada bloque (meta: que la línea real baje al menos 3 de los 9 días).
-  2. **Mini demo para el cliente el día 5** con lo que ya esté en verde, para subir la relación equipo–cliente.
+  1. **Planear con mis días reales:** comprometerme solo con lo que cabe en los **dos fines de semana** que caen dentro del sprint (no en uno solo), repartir las tareas entre ambos y actualizar el burndown al cerrar cada jornada. Meta: que la línea real baje en al menos 2 momentos del sprint y terminar antes de la fecha de cierre.
+  2. **Mini demo para el cliente al terminar el primer fin de semana** con lo que ya esté en verde, para subir la relación equipo–cliente.
 
 ## Parte D — La versión 1.0 · 🎩 desarrollador
 

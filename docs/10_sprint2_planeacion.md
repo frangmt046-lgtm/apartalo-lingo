@@ -59,22 +59,22 @@ Tareas (también están como lista dentro de cada issue):
 
 | Actividad | Horas por día | Días hábiles | Días libres | Capacidad (h) | Trabajo asignado (h) | ¿Verde o rojo? |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Desarrollo | 1 | 9 | 1 | 8 | 4 | 🟢 Verde |
-| Pruebas | 1 | 9 | 1 | 8 | 6 | 🟢 Verde |
-| Documentación | 1 | 9 | 1 | 8 | 7 | 🟢 Verde |
-| **Total** | **3** | | | **24** | **17** | 🟢 Verde |
+| Desarrollo | 2 | 9 | 7 | 4 | 4 | 🟢 Verde |
+| Pruebas | 3 | 9 | 7 | 6 | 6 | 🟢 Verde |
+| Documentación | 4 | 9 | 7 | 8 | 7 | 🟢 Verde |
+| **Total** | **9** | | | **18** | **17** | 🟢 Verde |
 
-Capacidad = horas por día × (días hábiles − días libres). Ejemplo: Desarrollo = 1 × (9 − 1) = 8 h.
+Capacidad = horas por día × (días hábiles − días libres). Ejemplo: Desarrollo = 2 × (9 − 7) = 4 h.
 
-Mis días libres y por qué: 1 día reservado para el trabajo y las entregas de otras materias. Planeo 3 h diarias y no 4 (la acción de la retrospectiva) porque en el Sprint 1 el trabajo y el horario fueron mi impedimento todos los días.
+Mis días libres y por qué: **7 de los 9 días hábiles**. Trabajo de lunes a viernes y solo puedo hacer tareas en fin de semana (el profesor conoce mi situación), así que entre semana no avanzo en el proyecto. Cuento 2 jornadas largas de 9 h, que equivalen a mis días de fin de semana. Por eso la acción de la retrospectiva ("4 horas diarias") no es realista para mí: la reemplazo por jornadas de fin de semana.
 
-Si quedó algo en rojo, qué negocié como PO: nada quedó en rojo. Documentación es la más justa (7 de 8 h); si se pasa, la primera en salir sería la revisión del glosario y del prototipo de Figma (se queda como "revisar" en el análisis de impacto).
+Si quedó algo en rojo, qué negocié como PO: nada quedó en rojo, pero Desarrollo y Pruebas quedan exactas (4 de 4 h y 6 de 6 h): cualquier imprevisto las pone en rojo. Si pasa, la primera en salir sería la revisión del glosario y del prototipo de Figma (se queda como "revisar" en el análisis de impacto) y, después, el RNF #22 regresaría al backlog.
 
 ## 10.5 La retrospectiva del Sprint 1, aplicada
 
 | Acción de la retrospectiva del Sprint 1 | Qué hice en este sprint | Dónde se ve (enlace) |
 |---|---|---|
-| 1. Trabajar 4 horas diarias | La planeé (3 h/día en la capacidad), pero **no la cumplí**: el trabajo se concentró al final del sprint. Se ve en la línea plana del burndown. | [burndown](12_burndown_y_herramientas.md) · [`burndown_sprint2.xlsx`](../burndown_sprint2.xlsx) |
+| 1. Trabajar 4 horas diarias | **No la cumplí**: entre semana trabajo y no puedo avanzar. En la capacidad la cambié por 2 jornadas de fin de semana (10.4), y aun así todo el trabajo se hizo en un solo fin de semana. Se ve en la línea plana del burndown. | [burndown](12_burndown_y_herramientas.md) · [`burndown_sprint2.xlsx`](../burndown_sprint2.xlsx) |
 | 2. Aumentar la cantidad de pruebas pytest | Pasé de 27 a 55 pruebas: nuevas unitarias y de aceptación del cambio, R3 completa con TDD y nuevas pruebas `rnf`. | [tests/](../tests) · [11_tdd_sprint2.md](11_tdd_sprint2.md) |
 
 ## 10.6 Pronóstico (Figura 7 del Tema 14)

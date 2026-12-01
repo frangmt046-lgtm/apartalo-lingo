@@ -53,7 +53,7 @@ Total: 9 + 9 + 6 + 6 + 2 + 2 = **34 personas** (22 devs, 6 testers, 2 DBA, 2 dis
 
 Justificación de las calificaciones de mi cliente (como las pondría Sofía):
 - **PO–cliente = 7:** el PO tomó su aviso del 9 de noviembre, lo convirtió en una historia (#24) con criterios claros y lo entregó en el mismo sprint sin romper lo que ya cobraba. Le quita puntos que en todo el sprint Sofía no supo nada hasta el final, y que el prototipo de Figma que se le iba a mostrar todavía no tiene el paquete de 5.
-- **Equipo–cliente = 5:** el equipo cumplió todo lo comprometido (velocidad 1.0), pero Sofía no vio ningún avance durante 8 de los 9 días: el burndown estuvo plano y todo llegó el último día. Para ella eso se siente como incertidumbre, aunque el resultado sea bueno.
+- **Equipo–cliente = 5:** el equipo cumplió todo lo comprometido (velocidad 1.0), pero Sofía no vio ningún avance durante el sprint: el burndown estuvo plano y todo llegó de golpe, incluso después de la fecha de cierre. Para ella eso se siente como incertidumbre, aunque el resultado sea bueno.
 
 **La relación más débil y qué cambiaría primero:** la **equipo–cliente**. La velocidad es buena porque me comprometo con poco, pero el cliente no ve el trabajo mientras ocurre. Lo primero que cambiaría es **mostrarle avance a mitad del sprint** (una mini demo el día 5 con lo que ya esté en verde) y avanzar en bloques diarios pequeños, para que el burndown baje poco a poco y no de golpe.
 
